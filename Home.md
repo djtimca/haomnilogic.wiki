@@ -4,6 +4,10 @@ Install and usage instructions are provided on the main page of this repo (https
 
 # Tips for Best Usage
 
+## Sensors
+
+We provide a few dashboard widgets and blocks which might be useful to you for some of your general sensors on our [Sensors](https://github.com/djtimca/haomnilogic/wiki/Sensors) page.
+
 ## Variable Speed Pumps
 
 Unfortunately Home Assistant doesn't have a "pump" entity with variable speed capabilities, so we have leveraged the "switch" entity for all pumps and added a custom service which will allow you to control your variable speed pumps.
