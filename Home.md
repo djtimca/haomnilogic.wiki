@@ -20,7 +20,7 @@ Overall the Home Assistant water heater entity works well, but the Dashboard con
 
 ## Lights
 
-The light controls in Omnilogic are generally pretty simple as they only have on/off and effect selection for ColorLogic V1 lights. I provide my use on the [Lights](https://github.com/djtimca/haomnilogic/wiki/Lights) page. I don't have V2 lights to show a way to control the brightness or speed in a dashboard but am open to anyone who can use the custom service to create a neat dashboard implementation to share!
+The light controls in Omnilogic are generally pretty simple as they only have on/off and effect selection for ColorLogic V1 lights. I provide my use on the [Lights](https://github.com/djtimca/haomnilogic/wiki/Lights) page. Thanks to @ahuffman we also have a view on how to implement [V2 Lights](https://github.com/djtimca/haomnilogic/wiki/V2-Lights).
 
 ## Valves/Relays
 
